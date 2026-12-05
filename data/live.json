@@ -4,7 +4,7 @@
       "id": "TRZh954LwUMR",
       "currentRound": 1,
       "roundInProgress": true,
-      "updated_at": "2026-12-05T11:57:00",
+      "updated_at": "2026-12-05T12:38:25",
       "players": [
         {
           "id": "D76QJxcGHjFT",
@@ -16,8 +16,8 @@
               "round": 1,
               "opponent": "Adam Gill",
               "opponentFaction": "Adeptus Mechanicus",
-              "playerScore": null,
-              "opponentScore": null
+              "playerScore": 39,
+              "opponentScore": 94
             }
           ]
         },
@@ -61,8 +61,8 @@
               "round": 1,
               "opponent": "Glenn Connolly",
               "opponentFaction": "Death Guard",
-              "playerScore": null,
-              "opponentScore": null
+              "playerScore": 96,
+              "opponentScore": 82
             }
           ]
         },
@@ -76,8 +76,8 @@
               "round": 1,
               "opponent": "Christopher Welbourne",
               "opponentFaction": "Orks",
-              "playerScore": null,
-              "opponentScore": null
+              "playerScore": 90,
+              "opponentScore": 39
             }
           ]
         },
@@ -91,8 +91,8 @@
               "round": 1,
               "opponent": "Paul Croghan",
               "opponentFaction": "T'au Empire",
-              "playerScore": null,
-              "opponentScore": null
+              "playerScore": 62,
+              "opponentScore": 56
             }
           ]
         },
@@ -106,8 +106,8 @@
               "round": 1,
               "opponent": "Tim Russell",
               "opponentFaction": "Space Marines (Astartes)",
-              "playerScore": null,
-              "opponentScore": null
+              "playerScore": 92,
+              "opponentScore": 79
             }
           ]
         },
@@ -121,8 +121,8 @@
               "round": 1,
               "opponent": "Alex Porter",
               "opponentFaction": "Blood Angels",
-              "playerScore": null,
-              "opponentScore": null
+              "playerScore": 100,
+              "opponentScore": 69
             }
           ]
         },
@@ -136,8 +136,8 @@
               "round": 1,
               "opponent": "Aidan Sutherley-Gilmour",
               "opponentFaction": "World Eaters",
-              "playerScore": null,
-              "opponentScore": null
+              "playerScore": 69,
+              "opponentScore": 98
             }
           ]
         },
@@ -151,8 +151,8 @@
               "round": 1,
               "opponent": "Phil Slattery",
               "opponentFaction": "Space Marines (Astartes)",
-              "playerScore": null,
-              "opponentScore": null
+              "playerScore": 78,
+              "opponentScore": 64
             }
           ]
         }
