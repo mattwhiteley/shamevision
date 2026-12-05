@@ -4,7 +4,7 @@
       "id": "TRZh954LwUMR",
       "currentRound": 2,
       "roundInProgress": true,
-      "updated_at": "2026-12-05T15:36:18",
+      "updated_at": "2026-12-05T16:16:57",
       "players": [
         {
           "id": "D76QJxcGHjFT",
@@ -23,8 +23,8 @@
               "round": 2,
               "opponent": "Alex Coney",
               "opponentFaction": "Dark Angels",
-              "playerScore": null,
-              "opponentScore": null
+              "playerScore": 30,
+              "opponentScore": 100
             }
           ]
         },
@@ -45,8 +45,8 @@
               "round": 2,
               "opponent": "Alan Percival",
               "opponentFaction": "Dark Angels",
-              "playerScore": null,
-              "opponentScore": null
+              "playerScore": 87,
+              "opponentScore": 90
             }
           ]
         },
@@ -67,8 +67,8 @@
               "round": 2,
               "opponent": "Jack Turner",
               "opponentFaction": "Orks",
-              "playerScore": null,
-              "opponentScore": null
+              "playerScore": 42,
+              "opponentScore": 88
             }
           ]
         },
@@ -89,8 +89,8 @@
               "round": 2,
               "opponent": "Ben Piddington",
               "opponentFaction": "Leagues of Votann",
-              "playerScore": null,
-              "opponentScore": null
+              "playerScore": 88,
+              "opponentScore": 75
             }
           ]
         },
@@ -133,8 +133,8 @@
               "round": 2,
               "opponent": "Jack Kerins Mahon",
               "opponentFaction": "Necrons",
-              "playerScore": null,
-              "opponentScore": null
+              "playerScore": 100,
+              "opponentScore": 21
             }
           ]
         },
@@ -155,8 +155,8 @@
               "round": 2,
               "opponent": "Ben Adams",
               "opponentFaction": "Adeptus Custodes",
-              "playerScore": null,
-              "opponentScore": null
+              "playerScore": 88,
+              "opponentScore": 42
             }
           ]
         },
@@ -221,8 +221,8 @@
               "round": 2,
               "opponent": "Nick Zivtins",
               "opponentFaction": "Emperor's Children",
-              "playerScore": null,
-              "opponentScore": null
+              "playerScore": 29,
+              "opponentScore": 100
             }
           ]
         }
