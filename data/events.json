@@ -1,51 +1,20 @@
 {
   "events": [
         {
-      "id": "cIkmaPfe2nHG",
-      "shortName": "Autumn ITT",
-      "eventName": "The Autumn I. T. T. - INTERNATIONAL TEAM TOURNAMENT - November",
-      "bcpUrl": "https://www.bestcoastpairings.com/event/cIkmaPfe2nHG",
-      "eventType": "team",
-      "teamSize": 5,
+      "id": "TRZh954LwUMR",
+      "shortName": "Bedford SM",
+      "eventName": "THE BEDFORDSHIRE 40K SUPER MAJOR",
+      "bcpUrl": "https://www.bestcoastpairings.com/event/TRZh954LwUMR",
+      "eventType": "singles",
       "totalRounds": 5,
       "timezone": "Europe/London",
       "roundDurationMinutes": 180,
-      "teams": [
-        {
-          "name": "PSSN - [B]last Template Enjoyers",
-          "memberIds": ["member-harvey-r", "member-henry-bamford", "member-kareem-hussain", "member-samuel-hardisty", "member-tom-mccaughey"]
-        },
-        {
-          "name": "PSSN - [C]lap or Be Clapped",
-          "memberIds": ["member-gabriel-evans", "member-jack-turner", "member-nathan-sears", "member-tim-waters", "member-tom-durrands"]
-        },
-        {
-          "name": "PSSN - [G]its",
-          "memberIds": ["member-ben-mccarthy", "member-chris-enderby", "member-paul-looker", "member-robert-briden", "member-will-gilbert"]
-        },
-        {
-          "name": "PSSN - Coinflip appreciation society",
-          "memberIds": ["member-ben-adams", "member-guy-miscampbell", "member-matthew-yeoh", "member-nora-tinfou", "member-spencer-james"]
-        },
-        {
-          "name": "PSSN - Full Metal Shame",
-          "memberIds": ["member-alex-ford", "member-anthony-keen", "member-cayleb-langhals", "member-daniel-green", "member-matt-whiteley"]
-        },
-        {
-          "name": "PSSN - T[h]e Captain Off",
-          "memberIds": ["member-alex-higgins", "member-george-hau", "member-john-hamer", "member-marko-preocanin", "member-ryan-hamilton"]
-        },
-        {
-          "name": "PSSN: Wizard of Odds",
-          "memberIds": ["member-aneurin-brewer", "member-callum-watts", "member-christian-bailly", "member-oscar-luckin", "member-stratis-limnios"]
-        }
-      ],
       "schedule": [
-        { "round": 1, "start": "2026-11-14T09:30:00" },
-        { "round": 2, "start": "2026-11-14T14:00:00" },
-        { "round": 3, "start": "2026-11-14T17:45:00" },
-        { "round": 4, "start": "2026-11-15T09:30:00" },
-        { "round": 5, "start": "2026-11-15T14:00:00" }
+        { "round": 1, "start": "2026-12-05T09:30:00" },
+        { "round": 2, "start": "2026-12-05T13:45:00" },
+        { "round": 3, "start": "2026-12-05T17:15:00" },
+        { "round": 4, "start": "2026-12-06T09:30:00" },
+        { "round": 5, "start": "2026-12-06T13:45:00" }
       ]
     }
   ]
