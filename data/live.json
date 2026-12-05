@@ -2,9 +2,9 @@
   "events": [
     {
       "id": "TRZh954LwUMR",
-      "currentRound": 1,
+      "currentRound": 2,
       "roundInProgress": true,
-      "updated_at": "2026-12-05T12:38:25",
+      "updated_at": "2026-12-05T15:36:18",
       "players": [
         {
           "id": "D76QJxcGHjFT",
@@ -18,6 +18,13 @@
               "opponentFaction": "Adeptus Mechanicus",
               "playerScore": 39,
               "opponentScore": 94
+            },
+            {
+              "round": 2,
+              "opponent": "Alex Coney",
+              "opponentFaction": "Dark Angels",
+              "playerScore": null,
+              "opponentScore": null
             }
           ]
         },
@@ -33,6 +40,13 @@
               "opponentFaction": "Leagues of Votann",
               "playerScore": 100,
               "opponentScore": 13
+            },
+            {
+              "round": 2,
+              "opponent": "Alan Percival",
+              "opponentFaction": "Dark Angels",
+              "playerScore": null,
+              "opponentScore": null
             }
           ]
         },
@@ -48,6 +62,13 @@
               "opponentFaction": "Leagues of Votann",
               "playerScore": 90,
               "opponentScore": 78
+            },
+            {
+              "round": 2,
+              "opponent": "Jack Turner",
+              "opponentFaction": "Orks",
+              "playerScore": null,
+              "opponentScore": null
             }
           ]
         },
@@ -63,6 +84,13 @@
               "opponentFaction": "Death Guard",
               "playerScore": 96,
               "opponentScore": 82
+            },
+            {
+              "round": 2,
+              "opponent": "Ben Piddington",
+              "opponentFaction": "Leagues of Votann",
+              "playerScore": null,
+              "opponentScore": null
             }
           ]
         },
@@ -78,6 +106,13 @@
               "opponentFaction": "Orks",
               "playerScore": 90,
               "opponentScore": 39
+            },
+            {
+              "round": 2,
+              "opponent": "Alex Fleet",
+              "opponentFaction": "Space Marines (Astartes)",
+              "playerScore": 99,
+              "opponentScore": 81
             }
           ]
         },
@@ -93,6 +128,13 @@
               "opponentFaction": "T'au Empire",
               "playerScore": 62,
               "opponentScore": 56
+            },
+            {
+              "round": 2,
+              "opponent": "Jack Kerins Mahon",
+              "opponentFaction": "Necrons",
+              "playerScore": null,
+              "opponentScore": null
             }
           ]
         },
@@ -108,6 +150,13 @@
               "opponentFaction": "Space Marines (Astartes)",
               "playerScore": 92,
               "opponentScore": 79
+            },
+            {
+              "round": 2,
+              "opponent": "Ben Adams",
+              "opponentFaction": "Adeptus Custodes",
+              "playerScore": null,
+              "opponentScore": null
             }
           ]
         },
@@ -123,6 +172,13 @@
               "opponentFaction": "Blood Angels",
               "playerScore": 100,
               "opponentScore": 69
+            },
+            {
+              "round": 2,
+              "opponent": "Sean McQuaid",
+              "opponentFaction": "Genestealer Cult",
+              "playerScore": null,
+              "opponentScore": null
             }
           ]
         },
@@ -138,6 +194,13 @@
               "opponentFaction": "World Eaters",
               "playerScore": 69,
               "opponentScore": 98
+            },
+            {
+              "round": 2,
+              "opponent": "Mason Stout",
+              "opponentFaction": "Thousand Sons",
+              "playerScore": null,
+              "opponentScore": null
             }
           ]
         },
@@ -153,6 +216,13 @@
               "opponentFaction": "Space Marines (Astartes)",
               "playerScore": 78,
               "opponentScore": 64
+            },
+            {
+              "round": 2,
+              "opponent": "Nick Zivtins",
+              "opponentFaction": "Emperor's Children",
+              "playerScore": null,
+              "opponentScore": null
             }
           ]
         }
