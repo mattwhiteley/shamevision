@@ -4,7 +4,7 @@
       "id": "TRZh954LwUMR",
       "currentRound": 5,
       "roundInProgress": true,
-      "updated_at": "2026-12-06T14:46:26",
+      "updated_at": "2026-12-06T16:22:56",
       "players": [
         {
           "id": "D76QJxcGHjFT",
@@ -109,8 +109,8 @@
               "round": 5,
               "opponent": "Matthew Lockwood",
               "opponentFaction": "Emperor's Children",
-              "playerScore": null,
-              "opponentScore": null
+              "playerScore": 100,
+              "opponentScore": 59
             }
           ]
         },
