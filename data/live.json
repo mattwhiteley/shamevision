@@ -3,8 +3,8 @@
     {
       "id": "TRZh954LwUMR",
       "currentRound": 5,
-      "roundInProgress": true,
-      "updated_at": "2026-12-06T16:22:56",
+      "roundInProgress": false,
+      "updated_at": "2026-12-06T19:57:19",
       "players": [
         {
           "id": "D76QJxcGHjFT",
@@ -66,8 +66,8 @@
               "round": 5,
               "opponent": "Sean McQuaid",
               "opponentFaction": "Genestealer Cult",
-              "playerScore": null,
-              "opponentScore": null
+              "playerScore": 100,
+              "opponentScore": 87
             }
           ]
         },
@@ -152,8 +152,8 @@
               "round": 5,
               "opponent": "Stanley Peddle",
               "opponentFaction": "Necrons",
-              "playerScore": null,
-              "opponentScore": null
+              "playerScore": 86,
+              "opponentScore": 84
             }
           ]
         },
@@ -195,8 +195,8 @@
               "round": 5,
               "opponent": "charles shelley",
               "opponentFaction": "Dark Angels",
-              "playerScore": null,
-              "opponentScore": null
+              "playerScore": 96,
+              "opponentScore": 77
             }
           ]
         },
@@ -238,8 +238,8 @@
               "round": 5,
               "opponent": "Michael Boyle",
               "opponentFaction": "Dark Angels",
-              "playerScore": null,
-              "opponentScore": null
+              "playerScore": 56,
+              "opponentScore": 93
             }
           ]
         },
@@ -281,8 +281,8 @@
               "round": 5,
               "opponent": "Matthew Stredwick",
               "opponentFaction": "Death Guard",
-              "playerScore": null,
-              "opponentScore": null
+              "playerScore": 100,
+              "opponentScore": 70
             }
           ]
         },
@@ -324,8 +324,8 @@
               "round": 5,
               "opponent": "Reece Knight",
               "opponentFaction": "Aeldari",
-              "playerScore": null,
-              "opponentScore": null
+              "playerScore": 85,
+              "opponentScore": 87
             }
           ]
         },
@@ -367,8 +367,8 @@
               "round": 5,
               "opponent": "Paul Bridge",
               "opponentFaction": "Space Marines (Astartes)",
-              "playerScore": null,
-              "opponentScore": null
+              "playerScore": 76,
+              "opponentScore": 85
             }
           ]
         },
@@ -410,8 +410,8 @@
               "round": 5,
               "opponent": "Connor Beattie",
               "opponentFaction": "Leagues of Votann",
-              "playerScore": null,
-              "opponentScore": null
+              "playerScore": 56,
+              "opponentScore": 100
             }
           ]
         }
