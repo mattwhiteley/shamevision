@@ -3,8 +3,8 @@
     {
       "id": "TRZh954LwUMR",
       "currentRound": 4,
-      "roundInProgress": false,
-      "updated_at": "2026-12-05T21:12:37",
+      "roundInProgress": true,
+      "updated_at": "2026-12-06T12:32:47",
       "players": [
         {
           "id": "D76QJxcGHjFT",
@@ -59,8 +59,8 @@
               "round": 4,
               "opponent": "Ben Piddington",
               "opponentFaction": "Leagues of Votann",
-              "playerScore": null,
-              "opponentScore": null
+              "playerScore": 61,
+              "opponentScore": 90
             }
           ]
         },
@@ -95,8 +95,8 @@
               "round": 4,
               "opponent": "William Pierce",
               "opponentFaction": "Leagues of Votann",
-              "playerScore": null,
-              "opponentScore": null
+              "playerScore": 55,
+              "opponentScore": 85
             }
           ]
         },
@@ -131,8 +131,8 @@
               "round": 4,
               "opponent": "Leo Bilton",
               "opponentFaction": "Dark Angels",
-              "playerScore": null,
-              "opponentScore": null
+              "playerScore": 95,
+              "opponentScore": 95
             }
           ]
         },
@@ -203,8 +203,8 @@
               "round": 4,
               "opponent": "Ashley Farn",
               "opponentFaction": "Space Marines (Astartes)",
-              "playerScore": null,
-              "opponentScore": null
+              "playerScore": 94,
+              "opponentScore": 68
             }
           ]
         },
@@ -239,8 +239,8 @@
               "round": 4,
               "opponent": "Edward Diamond",
               "opponentFaction": "Adeptus Custodes",
-              "playerScore": null,
-              "opponentScore": null
+              "playerScore": 85,
+              "opponentScore": 84
             }
           ]
         },
@@ -275,8 +275,8 @@
               "round": 4,
               "opponent": "Kris Owen",
               "opponentFaction": "Space Marines (Astartes)",
-              "playerScore": null,
-              "opponentScore": null
+              "playerScore": 99,
+              "opponentScore": 67
             }
           ]
         },
@@ -311,8 +311,8 @@
               "round": 4,
               "opponent": "Phil Slattery",
               "opponentFaction": "Space Marines (Astartes)",
-              "playerScore": null,
-              "opponentScore": null
+              "playerScore": 100,
+              "opponentScore": 63
             }
           ]
         },
@@ -347,8 +347,8 @@
               "round": 4,
               "opponent": "Matthew Lockwood",
               "opponentFaction": "Emperor's Children",
-              "playerScore": null,
-              "opponentScore": null
+              "playerScore": 99,
+              "opponentScore": 68
             }
           ]
         }
