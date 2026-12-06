@@ -4,7 +4,7 @@
       "id": "TRZh954LwUMR",
       "currentRound": 4,
       "roundInProgress": true,
-      "updated_at": "2026-12-06T12:32:47",
+      "updated_at": "2026-12-06T12:34:23",
       "players": [
         {
           "id": "D76QJxcGHjFT",
@@ -167,8 +167,8 @@
               "round": 4,
               "opponent": "Danny Whitelaw",
               "opponentFaction": "Space Marines (Astartes)",
-              "playerScore": null,
-              "opponentScore": null
+              "playerScore": 94,
+              "opponentScore": 90
             }
           ]
         },
